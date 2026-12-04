@@ -1,6 +1,7 @@
 # Inspirations
 - Le style d'art est beaucoup inspiré du film Le Petit Prince, que j'apprécie particulièrement. On peut voir dans cette image que les couleurs sont douces et invitantes et qu'on joue avec les textures (on dirait que tout est fait en papier)
 - <img width="2420" height="1361" alt="image" src="https://github.com/user-attachments/assets/ce04ff65-4249-491f-b066-6f7151179655" /> (source: https://www.themoviedb.org/movie/309809-the-little-prince/images/backdrops)
+- Idéalement, avec le temps, l'habileté et les ressources, j'aurais pris du plaisir à essayeer de reproduire cette texture de papier que je trouve magnifique.
 
 
 # Recherche
