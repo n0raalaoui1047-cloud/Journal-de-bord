@@ -1,5 +1,6 @@
 # Inspirations
-
+- Je voulais produire une animation avec les mêmes thèmes centraux que ceux de mon TP3: On suit un personnage solitaire pendant une journée de son quotidien.
+- Je voulais quand même changer quelques éléments, comme le sentiment d'un quotidien interminable et sans sens, plutôt mélancholique. Cette fois-ci, je voulais plutôt un quotidien silencieux, mais d'une manière réconfortante. Je voulais que mon personnage soit bien dans sa solitude.
 
 # Recherche
 - Problème rencontré 1: J'avais de la difficulté à dessiner sur l'ordinateur à mon goût, alors j'ai voulu essayer de dessiner à la main. J'ai vite compris que ce serait un long travail pour un résultat qui ne me plairait pas. Même- si je faisais 60 dessins parfaits, l'animation serait beaucoup trop lente.
