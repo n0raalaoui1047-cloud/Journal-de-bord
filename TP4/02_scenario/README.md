@@ -52,7 +52,7 @@ INTÉRIEUR : Courte séquence en accéléré où il lit et change progressivemen
 
 INTÉRIEUR : Il finit par s’endormir sur le sol avec son livre. On garde le dernier plan quelques instants.
 
-
+Total: 60 secondes
 
 
 # Intention
