@@ -1,6 +1,9 @@
 # Inspirations
 - Je voulais produire une animation avec les mêmes thèmes centraux que ceux de mon TP3: On suit un personnage solitaire pendant une journée de son quotidien.
 - Je voulais quand même changer quelques éléments, comme le sentiment d'un quotidien interminable et sans sens, plutôt mélancholique. Cette fois-ci, je voulais plutôt un quotidien silencieux, mais d'une manière réconfortante. Je voulais que mon personnage soit comfortable dans sa solitude. Mon but était d'essayer de travailler le même archétype en changeant son environnement.
+- Le style d'art est beaucoup inspiré du film Le Petit Prince, que j'apprécie particulièrement. On peut voir dans cette image que les couleurs sont douces et invitantes et qu'on joue avec les textures (on dirait que tout est fait en papier)
+- <img width="2420" height="1361" alt="image" src="https://github.com/user-attachments/assets/ce04ff65-4249-491f-b066-6f7151179655" /> (source: https://www.themoviedb.org/movie/309809-the-little-prince/images/backdrops)
+
 
 # Recherche
 - Problème rencontré 1: J'avais de la difficulté à dessiner sur l'ordinateur à mon goût, alors j'ai voulu essayer de dessiner à la main. J'ai vite compris que ce serait un long travail pour un résultat qui ne me plairait pas. Même- si je faisais 60 dessins parfaits, l'animation serait beaucoup trop lente.
