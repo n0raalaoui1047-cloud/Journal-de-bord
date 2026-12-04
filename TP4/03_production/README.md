@@ -6,3 +6,8 @@
 <img width="3024" height="4032" alt="IMG_0700" src="https://github.com/user-attachments/assets/67ef35ad-dd74-4f97-96d9-3f3f378f61d7" />
 - J'ai tout assemblé sur une pancarte de mousse tapissée de fausse neige, ce qui a complété mon premier diorama.
 - <img width="623" height="831" alt="mail google" src="https://github.com/user-attachments/assets/4ef1ee10-72d3-4ff6-b162-0f209d2b3b01" />
+- Pour le deuxième diorama (intérieur), j'ai construit une base avec les mêmes matériaux et je l'ai peinte de la même manière. J'ai ensuite ajouté des éléments pour meubler l'intérieur. Un tapis turque (avec beaucoup moins de détails), un tabouret avec son oreiller et un livre.
+- <img width="3024" height="4032" alt="IMG_0698" src="https://github.com/user-attachments/assets/d3fc9f70-5b3a-408f-975c-4c3b89c94b50" />
+- Plus tard, j'ai ajouté des détails pour donner de la vie à cette scène qui se situe à l'entrée de la cabane: une étagère, des crochets, des gants accrochés, plus de livres (qu'on ne voit pas ici) et une lumière créée avec le bas d'une bouteille en plastique (pour imiter du verre)
+- <img width="4032" height="3024" alt="unnamed" src="https://github.com/user-attachments/assets/265eb8ff-c308-4368-b0ac-166c3d313c4c" />
+
