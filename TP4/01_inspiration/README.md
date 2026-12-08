@@ -16,6 +16,10 @@
 - Problème 4: Je n'arrivais pas à construire un personnage qui tiendrait debout pour faire les scènes.
 - Solution 4: J'ai utilisé le fil en métal qui sert de squelette pour le fixer au sol avec des trous.
 - <img width="3024" height="4032" alt="IMG_0718" src="https://github.com/user-attachments/assets/a53fb794-52b7-4b17-9d8d-5548a947e484" />
+- Problème 5: Je n'avais pas le matériel professionel pour avoir le meilleur des rendements en filmant (lumière, support de téléphone, etc.)
+- Solution 5: J'ai utilisé une vieille boite en carton pour créer le support de téléphone (que j'ai placé sur des livres
+ et j'ai utilisé l'écran de mon ordinateur pour mettre un peu plus de luminosité.
+- <img width="623" height="831" alt="mail google" src="https://github.com/user-attachments/assets/46c30104-8f43-4c87-b1ec-d7ade054abe9" />
 
 
   
