@@ -57,5 +57,5 @@ Total: 60 secondes
 
 # Intention
 - Je voulais produire une animation avec les mêmes thèmes centraux que ceux de mon TP3: On suit un personnage solitaire pendant une journée de son quotidien.
-- Je voulais quand même changer quelques éléments, comme le sentiment d'un quotidien interminable et sans sens, plutôt mélancholique. Cette fois-ci, je voulais plutôt un quotidien silencieux, mais d'une manière réconfortante. Je voulais que mon personnage soit comfortable dans sa solitude. Mon but était d'essayer de travailler le même archétype en changeant son environnement.
-- On peut observer une contraste avec mon personnage du TP3, qui travaillait sur son ordinateur, tandit que le personnage dans mon TP4 vit une vie plus calme et plongée dans les livres.
+- Je voulais quand même changer quelques éléments, comme le sentiment d'un quotidien interminable et sans sens, plutôt mélancholique. Cette fois-ci, je voulais plutôt un quotidien ou il s'amuse dans sa bulle. Je voulais que mon personnage soit comfortable dans sa solitude. Mon but était d'essayer de travailler le même archétype en changeant son environnement.
+- On peut observer une contraste avec mon personnage du TP3, qui travaillait sur son ordinateur, tandit que le personnage dans mon TP4 vit une vie moins structurée, plus amusante et plongée dans les livres.
