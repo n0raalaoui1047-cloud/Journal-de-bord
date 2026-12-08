@@ -13,8 +13,8 @@
 - Problème 3: Je voulais créer une atmosphère pour ma scène extérieure qui est une cabine dans une forêt. Je me suis rendue compte que ce serait très compliqué de fabriquer les arbres et tous les éléments de la forêt (qui sont complexes et ont besoin de matériaux précis)
 - Solution 3: J'ai décidé de faire une scène enneigée à l'aide des matériaux suggérés par ChatGPT.
 - <img width="705" height="414" alt="Screenshot 2026-12-04 140710" src="https://github.com/user-attachments/assets/7bb9e7fc-cc09-4f17-90c9-7ba504d02d30" />
-Problème 4: Je n'arrivais pas à construire un personnage qui tiendrait debout pour faire les scènes.
-Solution 4: J'ai utilisé le fil en métal qui sert de squelette pour le fixer au sol avec des trous.
+- Problème 4: Je n'arrivais pas à construire un personnage qui tiendrait debout pour faire les scènes.
+- Solution 4: J'ai utilisé le fil en métal qui sert de squelette pour le fixer au sol avec des trous.
 - <img width="3024" height="4032" alt="IMG_0718" src="https://github.com/user-attachments/assets/a53fb794-52b7-4b17-9d8d-5548a947e484" />
 
 
