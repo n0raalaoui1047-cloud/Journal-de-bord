@@ -14,6 +14,8 @@
 - <img width="4032" height="3024" alt="unnamed" src="https://github.com/user-attachments/assets/265eb8ff-c308-4368-b0ac-166c3d313c4c" />
 
 ## Tournage 
+- J'ai utilisé l'application Stop Motion Studio sur mon téléphone.
+- J'ai utilisé une fréquence de 12FPS.
 <img width="3024" height="4032" alt="IMG_5912" src="https://github.com/user-attachments/assets/4bb4c237-12bc-4814-bd5c-77d520af55e7" />
 <img width="3024" height="4032" alt="IMG_5913" src="https://github.com/user-attachments/assets/62a45418-42f5-4373-8069-dd64df6b1ccb" />
 <img width="3024" height="4032" alt="IMG_0717 (2)" src="https://github.com/user-attachments/assets/f9520371-aa43-427d-8edc-22b7b21dcdf1" />
