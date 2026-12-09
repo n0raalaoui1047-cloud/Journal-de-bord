@@ -1,57 +1,104 @@
 # Scénario
 
-0–5 sec
+0–4 sec
 
-EXTÉRIEUR : Plan d’ensemble de la forêt enneigée, des arbres et de la petite cabane.
+Vue d'ensemble avec titre (Bob le lecteur: une petite histoire d'hiver)
 
-5–8 sec
+4-6 sec 
 
-EXTÉRIEUR : Le personnage apparaît dans le cadre.
+TEXTE : "Le vent soufflait fort, mais Bob, lui, dansait."
 
-8–16 sec
+6-12 sec
 
-EXTÉRIEUR : Il marche en direction de la cabane.
+EXTÉRIEUR : Le personnage marche et danse dans la neige.
 
-16–21 sec
+12-14 sec
 
-EXTÉRIEUR : Il arrive devant la porte et hésite un instant.
+TEXTE: "Au bout du chemin blanc, sa cabane l'attendait."
 
-21–24 sec
+14-17 sec
 
-EXTÉRIEUR : Il se retourne et s’éloigne de la porte.
+EXTÉRIEUR : Le personnage continue vers sa cabane.
 
-24–35 sec
+17-19 sec
 
-EXTÉRIEUR : Il se laisse tomber dans la neige et fait un ange dans la neige.
+TEXTE : "Devant la porte, Bob hésita..."
 
-35–39 sec
+19-23 sec
 
-EXTÉRIEUR : Il se relève et enlève la neige sur ses vêtements.
+EXTÉRIEUR : Debout devant la porte, le personnage regarde la neige.
 
-39–45 sec
+23-24 sec
 
-EXTÉRIEUR : Il retourne en direction de la cabane.
+TEXTE : "...puis plongea!"
 
-45–47 sec
+24-27 sec
 
-TRANSITION : Écran noir. On entend le bruit de la porte qui se referme.
+EXTÉRIEUR : Le personnage saute dans la neige.
 
-47–52 sec
+27-29 sec
 
-INTÉRIEUR : Le personnage est déjà dans la cabane. Il enlève son manteau et le suspend au porte-manteau.
+TEXTE : "Il en ressortit... plus cool que jamais."
 
-52–55 sec
+29-34 sec
 
-INTÉRIEUR : Il s’assoit et prend un livre.
+EXTÉRIEUR : Le personnage ressurgit de la neige, triomphant.
 
-55–58 sec
+34–36 sec
 
-INTÉRIEUR : Courte séquence en accéléré où il lit et change progressivement de position.
+TRANSITION : Le personnage est entré dans la cabine, et il barre sa porte.
 
-58–60 sec
+36-37 sec
 
-INTÉRIEUR : Il finit par s’endormir sur le sol avec son livre. On garde le dernier plan quelques instants.
+TEXTE : "Puis, bien au chaud, Bob lut..."
 
+37-43 sec
+
+INTÉRIEUR : Le personnage lit un livre en diverses position. Il transitionne de la position assise à couchée, etc.
+
+43-44 sec
+
+TEXTE : "...par terre,"
+
+44-45 sec 
+
+INTÉRIEUR: Le personnage est couché par terre en train de livre sur son ventre
+
+45-46 sec
+
+TEXTE : "... dans les airs"
+
+46-49 sec
+
+INTÉRIEUR: Le personnage lit dans les airs (collé au mur), en faisant le grand écart, puis avec le livre sur sa tête.
+
+49-50 sec
+
+TEXTE : "...sur le toit,"
+
+50-53 sec
+
+EXTÉRIEUR : Le personnage se tient sur une jambe en lisant sur le toit.
+
+53-54 sec
+
+TEXTE : "et même couché"
+
+55-58 sec 
+
+INTÉRIEUR : Le personnage est couché par terre sur son dos, avec le livre dans son visage.
+
+58-60 sec 
+
+TEXTE: "Dehors la tempête. Dedans, les histoires."
+
+60-63 sec
+
+FIN
+
+60-67 sec
+
+Crédits audio
 Total: 60 secondes
 
 
