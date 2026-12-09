@@ -1,6 +1,6 @@
 # Production
 ## Construction des dioramas
-- J'ai construit deux dioramas, un pour un scène extérieure et un pour une scène intérieure.
+- J'ai construit deux dioramas, un pour une scène extérieure et un pour une scène intérieure.
 - Matériaux utilisés: tissu en feutre, colle chaude, pancarte en mousse, peinture à l'eau et acrylique, plastique d'une bouteille d'eau, batonnets en bois, ficelle, fausse neige, pinces, exacto, couteau de sculpture, ciseaux, crayon et règle.
 - J'ai commencé par construire la cabane en bois de la scène extérieure, et je l'ai ensuite peinte avec de la peinture à l'eau pour créer un effet de bois rustique. Sa construction m'a pris une journée entière à cause de la difficulté initiale à travailler avec les matériaux.
 - <img width="3024" height="4032" alt="IMG_0697" src="https://github.com/user-attachments/assets/41c5db04-fd09-45f7-944d-4095ebf0e8a4" />
