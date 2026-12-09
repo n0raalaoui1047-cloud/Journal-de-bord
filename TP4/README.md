@@ -2,7 +2,6 @@
 
 [SOURCES.md](https://github.com/user-attachments/files/36112001/SOURCES.md)
 
-Sources:
 # Sources — « Bob le lecteur » (stop motion)
 ## Musique / Music
 
