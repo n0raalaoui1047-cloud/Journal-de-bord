@@ -4,9 +4,6 @@
 
 Sources:
 # Sources — « Bob le lecteur » (stop motion)
-
-All music and sound effects come from free online libraries. Every file below was downloaded on 2026-12-08 from the link shown.
-
 ## Musique / Music
 
 | Morceau | Auteur | Licence | Lien |
@@ -42,4 +39,4 @@ Les sons ont été coupés, mixés (volume, fondus) et parfois ralentis pour le 
 
 ## Montage
 
-Montage, stabilisation, correction des ombres/scintillement, étalonnage, intertitres animés et mixage audio : réalisés avec FFmpeg et Python (OpenCV) — logiciels libres.
+Montage, stabilisation, correction des ombres/scintillement, étalonnage, intertitres animés et mixage audio : réalisés avec FFmpeg et Python (OpenCV), logiciels libres.
